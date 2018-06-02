@@ -1,0 +1,1 @@
+Get started with the endpoint description on [Swagger](https://mobis-cee65.firebaseapp.com)
